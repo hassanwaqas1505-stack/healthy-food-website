@@ -1,0 +1,156 @@
+.menu-bar {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 5rem;
+}
+
+.menu-bar h1 {
+    font-size: 3.3rem;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    line-height: 1.3;
+}
+
+.menu-dishes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.menu-dishes .dish {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px 25px;
+    flex: 1 1 280px;
+    min-width: 280px;
+    max-width: 320px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.menu-dishes .dish img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.menu-dishes .dish h3 {
+    font-size: 20px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px 0 8px 0;
+    color: #1a1a1a;
+}
+
+.menu-dishes .dish p {
+    font-size: 18px;
+    font-weight: 600;
+    color: #f97316;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .menu-bar {
+        padding: 30px 20px;
+        margin-top: 3rem;
+    }
+
+    .menu-bar h1 {
+        font-size: 2.6rem;
+        margin-bottom: 30px;
+    }
+
+    .menu-dishes {
+        padding: 0 1rem;
+        box-sizing: border-box;
+        gap: 24px;
+    }
+
+    .menu-dishes .dish {
+        min-width: 240px;
+        max-width: 280px;
+    }
+
+    .menu-dishes .dish img {
+        height: 190px;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-bar {
+        padding: 24px 16px;
+        margin-top: 2rem;
+    }
+
+    .menu-bar h1 {
+        font-size: 2rem;
+        margin-bottom: 24px;
+    }
+
+    .menu-dishes {
+        padding: 0 1.5rem;
+        box-sizing: border-box;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .menu-dishes .dish {
+        min-width: 200px;
+        max-width: 240px;
+        flex: 0 1 45%;
+        padding: 22px 18px;
+    }
+
+    .menu-dishes .dish img {
+        height: 160px;
+    }
+
+    .menu-dishes .dish h3 {
+        font-size: 18px;
+    }
+
+    .menu-dishes .dish p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-bar h1 {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+    }
+
+    .menu-dishes {
+        padding: 0 1.2rem;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .menu-dishes .dish {
+        min-width: unset;
+        width: 75%;
+        max-width: 260px;
+        flex: 0 1 auto;
+        margin: 0 auto;
+        padding: 20px 16px;
+    }
+
+    .menu-dishes .dish img {
+        height: 180px;
+    }
+
+    .menu-dishes .dish h3 {
+        font-size: 17px;
+    }
+
+    .menu-dishes .dish p {
+        font-size: 15px;
+    }
+}

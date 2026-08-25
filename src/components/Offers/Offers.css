@@ -1,0 +1,205 @@
+.offers {
+    text-align: center;
+    padding: 60px 40px;
+    margin-top: 5rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.offers-label {
+    display: block;
+    color: #f97362;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.offers h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.offers p {
+    font-size: 1.2rem;
+    color: #666;
+    line-height: 1.7;
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+}
+
+.offers-grid {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.offer-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 35px 25px;
+    flex: 1 1 260px;
+    max-width: 300px;
+    text-align: center;
+    margin-top: 3rem;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.offer-card .badge {
+    display: inline-block;
+    background-color: #4ade80;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+}
+
+.offer-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+}
+
+.offer-card p {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.offer-card button {
+    background-color: transparent;
+    color: #4ade80;
+    border: 2px solid #4ade80;
+    padding: 10px 26px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.offer-card button:hover {
+    background-color: #4ade80;
+    color: #fff;
+}
+
+@media (max-width: 1024px) {
+    .offers {
+        padding: 50px 2rem;
+        margin-top: 3rem;
+        box-sizing: border-box;
+    }
+
+    .offers h1 {
+        font-size: 2.4rem;
+    }
+
+    .offers p {
+        font-size: 1.1rem;
+        max-width: 90%;
+    }
+
+    .offer-card {
+        flex: 1 1 220px;
+        max-width: 260px;
+    }
+}
+
+@media (max-width: 768px) {
+    .offers {
+        padding: 40px 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .offers-label {
+        font-size: 1rem;
+    }
+
+    .offers h1 {
+        font-size: 2rem;
+    }
+
+    .offers p {
+        font-size: 1rem;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .offers-grid {
+        gap: 18px;
+    }
+
+    .offer-card {
+        flex: 1 1 45%;
+        min-width: 180px;
+        max-width: 240px;
+        padding: 28px 18px;
+        margin-top: 1.5rem;
+    }
+
+    .offer-card h3 {
+        font-size: 18px;
+    }
+
+    .offer-card p {
+        font-size: 13px;
+    }
+
+    .offer-card button {
+        padding: 8px 20px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .offers {
+        padding: 30px 1.2rem;
+    }
+
+    .offers h1 {
+        font-size: 1.6rem;
+    }
+
+    .offers p {
+        font-size: 0.9rem;
+    }
+
+    .offers-grid {
+        gap: 14px;
+    }
+
+    .offer-card {
+        flex: 1 1 100%;
+        width: 75%;
+        max-width: 260px;
+        margin: 1rem auto 0 auto;
+        padding: 24px 16px;
+    }
+
+    .offer-card h3 {
+        font-size: 17px;
+    }
+
+    .offer-card p {
+        font-size: 13px;
+    }
+
+    .offer-card button {
+        padding: 8px 18px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,262 @@
+.header h1{
+    margin-top: 7rem;
+    font-size: 3.4rem;
+    margin-left: 16rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header p{
+    margin-left: 16rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: rgb(106, 106, 106);
+}
+.header .image{
+    float: right;
+    height: 30rem;
+    width: 45rem;
+    margin-top: -5rem;
+    margin-right: 10rem;
+    border-radius: 50%;
+}
+.header button{
+    margin-left: 16rem;
+    margin-top: 2rem;
+    padding: 1rem;
+    width: 9%;
+    cursor: pointer;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    border: 1px solid;
+    font-size: 1.1rem;
+    background-color: rgb(15, 160, 15);
+}
+.header button:hover{
+    background-color: rgb(42, 223, 42);
+    color: white;
+}
+.categories{
+    margin-top: 17rem;
+}
+.categories h1{
+    margin-left: 44rem;
+}
+.parent {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 4rem;
+    background-color: transparent;
+}
+
+.parent .child {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 24px 20px;
+    flex: 1 1 200px;
+    min-width: 200px;
+    max-width: 220px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.parent .child .imgCircle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: #c8f4d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    overflow: hidden;
+}
+
+.parent .child img {
+    width: 70%;
+    height: 70%;
+    border-radius: 50%;
+    object-fit: contain;
+}
+
+.parent .child h3 {
+    font-size: 20px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 5px 0;
+    color: #1a1a1a;
+}
+
+.parent .child p {
+    font-size: 14px;
+    color: #777;
+    margin: 0;
+}
+@media (max-width: 1024px) {
+    .header h1 {
+        margin-top: 5rem;
+        margin-left: 4rem;
+        font-size: 2.6rem;
+    }
+
+    .header p {
+        margin-left: 4rem;
+        font-size: 1.1rem;
+    }
+
+    .header .image {
+        float: none;
+        display: block;
+        height: auto;
+        width: 60%;
+        max-width: 26rem;
+        margin: 2rem auto 0 auto;
+        border-radius: 50%;
+    }
+
+    .header button {
+        margin-left: 4rem;
+        width: 20%;
+    }
+
+    .categories {
+        margin-top: 8rem;
+    }
+
+    .categories h1 {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .parent {
+        padding: 0 2rem;
+        box-sizing: border-box;
+    }
+
+    .parent .child {
+        min-width: 180px;
+        max-width: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        text-align: center;
+    }
+
+    .header h1 {
+        margin-top: 3rem;
+        margin-left: 0;
+        font-size: 2rem;
+        padding: 0 1rem;
+    }
+
+    .header p {
+        margin-left: 0;
+        font-size: 1rem;
+        padding: 0 1.5rem;
+    }
+
+    .header .image {
+        float: none;
+        display: block;
+        height: auto;
+        width: 75%;
+        max-width: 22rem;
+        margin: 2rem auto 0 auto;
+        border-radius: 50%;
+    }
+
+    .header button {
+        margin-left: 0;
+        margin-top: 1.5rem;
+        width: 50%;
+    }
+
+    .categories {
+        margin-top: 4rem;
+    }
+
+    .categories h1 {
+        margin-left: 0;
+        text-align: center;
+        font-size: 1.6rem;
+    }
+
+    .parent {
+        margin-top: 2rem;
+        gap: 16px;
+        padding: 0 1.5rem;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+
+    .parent .child {
+        min-width: 170px;
+        max-width: 200px;
+        flex: 0 1 45%;
+    }
+
+    .parent .child .imgCircle {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 1.6rem;
+    }
+
+    .header p {
+        font-size: 0.9rem;
+    }
+
+    .header .image {
+        width: 85%;
+        max-width: 18rem;
+    }
+
+    .header button {
+        width: 70%;
+        font-size: 1rem;
+        padding: 0.7rem;
+    }
+
+    .categories h1 {
+        font-size: 1.4rem;
+    }
+
+    .parent {
+        padding: 0 1.5rem;
+        gap: 14px;
+        justify-content: center;
+    }
+
+    .parent .child {
+        min-width: unset;
+        width: 65%;
+        max-width: 220px;
+        flex: 0 1 auto;
+        margin: 0 auto;
+        padding: 16px 12px;
+    }
+
+    .parent .child .imgCircle {
+        width: 90px;
+        height: 90px;
+    }
+
+    .parent .child h3 {
+        font-size: 17px;
+    }
+
+    .parent .child p {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+}
